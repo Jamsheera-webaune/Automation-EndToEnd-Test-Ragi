@@ -1,0 +1,40 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Automation test store</th></tr>
+<tr><td><a href="#t0">EndToEnd Test</a></td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num attn">3</td><td class="num">166,105</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Automation test store</th></tr></tbody><tbody id="t0"><tr><th colspan="4">EndToEnd Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">tests.CheckoutTest</td><td><a href="#m0">verifyOrderConfirmation</a></td><td rowspan="1">1763706841516</td><td rowspan="1">6514</td></tr><tr class="failedodd"><td rowspan="1">tests.LoginTest</td><td><a href="#m1">verifyLoginWithInvalidCredential</a></td><td rowspan="1">1763706785557</td><td rowspan="1">4461</td></tr><tr class="failedeven"><td rowspan="1">tests.UserHomePageTest</td><td><a href="#m2">VerifyUIElements</a></td><td rowspan="1">1763706800246</td><td rowspan="1">281</td></tr><tr><th colspan="4">EndToEnd Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">tests.CartTest</td><td><a href="#m3">verifyAddProductToCart</a></td><td rowspan="1">1763706856646</td><td rowspan="1">6734</td></tr><tr class="passedeven"><td><a href="#m4">verifyCartContainsAddedproduct</a></td><td rowspan="1">1763706871843</td><td rowspan="1">7989</td></tr><tr class="passedeven"><td><a href="#m5">verifyCartEmpty</a></td><td rowspan="1">1763706888344</td><td rowspan="1">16895</td></tr><tr class="passedodd"><td rowspan="1">tests.CheckoutTest</td><td><a href="#m6">verifyCheckout</a></td><td rowspan="1">1763706828547</td><td rowspan="1">6190</td></tr><tr class="passedeven"><td rowspan="1">tests.LoginTest</td><td><a href="#m7">verifyLoginWithValid</a></td><td rowspan="1">1763706772835</td><td rowspan="1">5904</td></tr><tr class="passedodd"><td rowspan="2">tests.RegistrationTest</td><td><a href="#m8">verifyRegWithMissingData</a></td><td rowspan="1">1763706762599</td><td rowspan="1">5828</td></tr><tr class="passedodd"><td><a href="#m9">verifyRegWithvaliddata</a></td><td rowspan="1">1763706745236</td><td rowspan="1">12054</td></tr><tr class="passedeven"><td rowspan="3">tests.SearchTest</td><td><a href="#m10">searchProduct</a></td><td rowspan="1">1763706805215</td><td rowspan="1">2158</td></tr><tr class="passedeven"><td><a href="#m11">searchProductWithPartial</a></td><td rowspan="1">1763706811836</td><td rowspan="1">1600</td></tr><tr class="passedeven"><td><a href="#m12">searchWithNoMatch</a></td><td rowspan="1">1763706818148</td><td rowspan="1">1696</td></tr></tbody>
+</table>
+<h2>EndToEnd Test</h2><h3 id="m0">tests.CheckoutTest#verifyOrderConfirmation</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Invalid message,Message Exprcted is Order Has Been Processed but got: CHECKOUT CONFIRMATION expected [true] but found [false]
+	at tests.CheckoutTest.verifyOrderConfirmation(CheckoutTest.java:83)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">tests.LoginTest#verifyLoginWithInvalidCredential</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: expected [My Account] but found [Account Login]
+	at tests.LoginTest.verifyLoginWithInvalidCredential(LoginTest.java:52)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 31 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">tests.UserHomePageTest#VerifyUIElements</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: The following asserts failed:
+	Checkout option not found expected [true] but found [false]
+	at tests.UserHomePageTest.VerifyUIElements(UserHomePageTest.java:62)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">tests.CartTest#verifyAddProductToCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">tests.CartTest#verifyCartContainsAddedproduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">tests.CartTest#verifyCartEmpty</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">tests.CheckoutTest#verifyCheckout</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">tests.LoginTest#verifyLoginWithValid</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">tests.RegistrationTest#verifyRegWithMissingData</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">tests.RegistrationTest#verifyRegWithvaliddata</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">tests.SearchTest#searchProduct</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">tests.SearchTest#searchProductWithPartial</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">tests.SearchTest#searchWithNoMatch</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

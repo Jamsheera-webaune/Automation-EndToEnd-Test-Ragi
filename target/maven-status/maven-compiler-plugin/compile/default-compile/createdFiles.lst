@@ -1,0 +1,12 @@
+pages\SearchResultPage.class
+utils\DataGenerator.class
+driver\DriverFactory.class
+pages\OrderConfirmPage.class
+pages\ProductPage.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\HomePage.class
+utils\AllureUtils.class
+pages\CheckoutPage.class
+pages\RegistrationPage.class
+pages\MyaccountPage.class

@@ -1,0 +1,23 @@
+<suite name="Automation test store">
+
+<listeners>
+
+
+
+<listener class-name="listeners.AllureTestListener"/>
+</listeners>
+
+<test name="EndToEnd Test">
+<classes>
+<class name="tests.RegistrationTest"></class>
+<class name="tests.LoginTest"></class>
+<class name="tests.UserHomePageTest"></class>
+ <class name="tests.SearchTest"></class>
+ <class name="tests.CheckoutTest"></class>
+<class name="tests.CartTest"></class>
+
+</classes>
+</test>
+
+
+</suite>
